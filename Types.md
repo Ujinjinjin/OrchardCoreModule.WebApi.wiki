@@ -7,7 +7,7 @@ Type index:
 
 ```csharp
 /// <summary> Content index item </summary>
-public class ContentItemIndex<T>
+class ContentItemIndex<T>
 {
     /// <summary> Content index ID </summary>
     public int Id { get; set; }
@@ -32,5 +32,21 @@ public class ContentItemIndex<T>
 
     /// <summary> Is deleted </summary>
     public bool IsDeleted { get; set; }
+}
+```
+
+## CallbackData
+
+```csharp
+class CallbackData
+{
+    /// <summary> Content Item Id </summary>
+    public string ContentItemId { get; set; }
+
+    /// <summary> Content Type </summary>
+    public string ContentType { get; set; }
+
+    /// <summary> Действие </summary>
+    public CallbackAction Action { get; set; }
 }
 ```

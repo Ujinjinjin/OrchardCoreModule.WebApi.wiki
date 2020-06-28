@@ -2,6 +2,7 @@ This section will be dedicated to type description used in OrchardCoreModule.Web
 
 Type index:
 * [ContentItemIndex](https://github.com/Ujinjinjin/OrchardCoreModule.WebApi/wiki/Types#contentitemindex)
+* [CallbackData](https://github.com/Ujinjinjin/OrchardCoreModule.WebApi/wiki/Types#callbackdata)
 
 ## ContentItemIndex
 

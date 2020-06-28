@@ -27,9 +27,16 @@ URL: {CMS_HOST}/api/content/getlist
 
 Query parameters:
 
+| type     | name        | required | description |
+| -------- | ----------- | -------- | ----------- |
+| string   | contentType | yes      | type of content to retrieve |
+| DateTime | dateFrom    | no       | retrieve content that updated after specified date |
+| bool     | published   | no       | null - search both published and not published content; true - only published; false - only unpublished |
+| bool     | isDeleted   | no       | null - search both deleted and not deleted content; true - only deleted; false - only not deleted |
+
 Result: IList<[ContentItemIndex](https://github.com/Ujinjinjin/OrchardCoreModule.WebApi/wiki/Types#contentitemindex)>
 
-Description:
+Description: Retrieve list of content items from CMS by filter
 
 # Synchronization controller
 
@@ -41,6 +48,11 @@ URL: {CMS_HOST}/api/sync/getcallbacklist
 
 Query parameters:
 
+| type     | name        | required | description |
+| -------- | ----------- | -------- | ----------- |
+| DateTime | dateFrom    | no       | retrieve content that updated after specified date |
+| bool     | published   | no       | null - search both published and not published content; true - only published; false - only unpublished |
+
 Result: IList<[CallbackData](https://github.com/Ujinjinjin/OrchardCoreModule.WebApi/wiki/Types#callbackdata)>
 
-Description:
+Description: Retrieve list of content 'change callbacks'. Require additional configuration for advanced synchronization

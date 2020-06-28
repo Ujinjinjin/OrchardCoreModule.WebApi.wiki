@@ -17,11 +17,7 @@ Query parameters:
 | string | contentType | yes      | type of content to retrieve |
 | bool   | published   | no       | null - search both published and not published contents; true - only published; false - only unpublished |
 
-Result:
-
-```json
-
-```
+Result: [ContentItemIndex](https://github.com/Ujinjinjin/OrchardCoreModule.WebApi/wiki/Types#contentitemindex)
 
 Description: retrieve content by ID and its type from CMS
 
@@ -31,11 +27,7 @@ URL: {CMS_HOST}/api/content/getlist
 
 Query parameters:
 
-Result:
-
-```json
-
-```
+Result: IList<[ContentItemIndex](https://github.com/Ujinjinjin/OrchardCoreModule.WebApi/wiki/Types#contentitemindex)>
 
 Description:
 
@@ -49,10 +41,6 @@ URL: {CMS_HOST}/api/sync/getcallbacklist
 
 Query parameters:
 
-Result:
-
-```json
-
-```
+Result: IList<[CallbackData](https://github.com/Ujinjinjin/OrchardCoreModule.WebApi/wiki/Types#callbackdata)>
 
 Description:
